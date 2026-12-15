@@ -1179,6 +1179,40 @@ dialog::backdrop {
   font-size: 11px;
   color: #c5d2c8;
 }
+.intro-video {
+  position: relative;
+  z-index: 1;
+  margin: 22px 0 0;
+  max-width: 400px;
+}
+.intro-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  border: 1px solid #4a6856;
+  background: #12302b;
+  box-shadow: 0 22px 45px -25px #0b1f1b;
+  object-fit: cover;
+}
+.intro-video video:focus-visible {
+  outline: 3px solid #9baf65;
+  outline-offset: 3px;
+}
+.intro-video figcaption {
+  margin-top: 10px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #c5d2c8;
+}
+.intro-video + .story-note {
+  margin-top: 30px;
+}
+@media (min-width: 761px) and (max-height: 1000px) {
+  .intro-video + .story-note {
+    display: none;
+  }
+}
 .story-note {
   display: flex;
   align-items: center;
@@ -1587,6 +1621,10 @@ dialog::backdrop {
     margin-bottom: 15px;
     margin-top: 15px;
     font-size: 9px;
+  }
+  .intro-video {
+    margin-top: 20px;
+    max-width: none;
   }
   .login-form-panel {
     padding: 36px 25px;

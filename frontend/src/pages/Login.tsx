@@ -4,6 +4,7 @@ import { useSession } from "../session";
 import { useAction } from "../hooks";
 import { Input } from "../components/Fields";
 import { ErrorPanel } from "../components/ErrorPanel";
+import { IntroVideo } from "../components/IntroVideo";
 export default function Login() {
   const { signIn } = useSession();
   const action = useAction();
@@ -36,6 +37,7 @@ export default function Login() {
             A thoughtful space for feedback, reflection, and the small steps
             that make a big difference.
           </p>
+          <IntroVideo />
           <div className="story-note">
             <MessageSquare size={24} />
             <span>
